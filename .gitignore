@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+
+.env
+mood_history.db
+
+test_key.py
+test_gemini.py

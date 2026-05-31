@@ -1,0 +1,9 @@
+streamlit
+google-generativeai
+python-dotenv
+opencv-python
+transformers
+torch
+pandas
+plotly
+sqlite-utils
